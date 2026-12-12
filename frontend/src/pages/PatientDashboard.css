@@ -1,0 +1,115 @@
+
+.patient-dashboard {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #F4F8F9;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-sidebar {
+  width: 260px;
+  min-height: 100vh;
+  padding: 25px 18px;
+  background-color: #FFFFFF;
+  border-right: 1px solid #E8EEEE;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 8px 30px;
+}
+
+.dashboard-logo-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #E5F5F5;
+  color: #018B95;
+  border-radius: 12px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.dashboard-logo h2 {
+  color: #263B3D;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.dashboard-logo h2 span {
+  color: #018B95;
+}
+
+
+.sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.navigation-heading {
+  margin: 22px 10px 8px;
+  color: #9AA9AA;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.navigation-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+
+  color: #637477;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+
+  border-radius: 9px;
+  transition: all 0.3s ease;
+}
+
+.navigation-link span:first-child {
+  width: 22px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.navigation-link:hover {
+  background-color: #EAF6F6;
+  color: #018B95;
+}
+
+.navigation-link.active {
+  background-color: #018B95;
+  color: #FFFFFF;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 20px 10px 5px;
+  border-top: 1px solid #E8EEEE;
+}
+
+.sidebar-footer p {
+  color: #263B3D;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.sidebar-footer small {
+  display: block;
+  margin-top: 6px;
+  color: #94A3A5;
+  font-size: 11px;
+}
+
