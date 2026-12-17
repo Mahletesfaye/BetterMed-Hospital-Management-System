@@ -1,0 +1,30 @@
+
+
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full application screen */
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Global styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f7f7;
+  color: #333333;
+}
+
+/* Consistent form fonts */
+button,
+input {
+  font-family: inherit;
+  font-size: inherit;
+}

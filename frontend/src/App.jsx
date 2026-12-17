@@ -1,15 +1,17 @@
-import { useState } from 'react'
 
+import { useState } from 'react'
 import './App.css'
+import CreateAccount from './pages/CreateAccount'
+
+
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-  <div>
-    <h1>BetterMed</h1>
-  </div>
+    <>
+    <createAccount />
+    </>
   )
+
 }
 
-export default App
+export default App;
